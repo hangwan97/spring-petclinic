@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="https://www.thymeleaf.org" th:replace="~{fragments/layout :: layout (~{::body},'food')}">
+<body>
+  <h2>Pet Food</h2>
+  <div class="row">
+    <div class="col-md-12">
+      <h3>Available Food Items</h3>
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Type</th>
+            <th>For Pet Type</th>
+            <th>Price</th>
+            <th>Image</th>
+            <th>Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Premium Dog Kibble</td>
+            <td>Dry Food</td>
+            <td>Dogs</td>
+            <td>$25.99</td>
+            <td><img src="https://placehold.co/100x80?text=Dog+Kibble" alt="Dog Kibble" class="img-thumbnail"/></td>
+            <td>High-protein formula with real chicken as the first ingredient. Supports healthy joints and promotes a shiny coat.</td>
+          </tr>
+          <tr>
+            <td>Gourmet Cat Food</td>
+            <td>Wet Food</td>
+            <td>Cats</td>
+            <td>$18.50</td>
+            <td><img src="https://placehold.co/100x80?text=Cat+Food" alt="Cat Food" class="img-thumbnail"/></td>
+            <td>Rich in nutrients with taurine for eye health. Contains omega fatty acids and no artificial preservatives.</td>
+          </tr>
+          <tr>
+            <td>Bird Seed Mix</td>
+            <td>Seeds</td>
+            <td>Birds</td>
+            <td>$12.75</td>
+            <td><img src="https://placehold.co/100x80?text=Bird+Seeds" alt="Bird Seed Mix" class="img-thumbnail"/></td>
+            <td>Blend of sunflower, millet, and nyjer seeds. Formulated for all types of pet birds with added vitamins.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

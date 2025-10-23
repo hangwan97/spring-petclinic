@@ -31,6 +31,15 @@ public class PetClinicRuntimeHints implements RuntimeHintsRegistrar {
 		hints.resources().registerPattern("mysql-default-conf");
 		hints.serialization().registerType(BaseEntity.class);
 		hints.serialization().registerType(Person.class);
+		hints.serialization().registerType(Person.class, "person");
+		hints.serialization().registerType(Person.class, "person.*");
+		hints.serialization().registerType(Person.class, "org.springframework.samples.petclinic.model.Person");
+		hints.serialization().registerType(Person.class, "org.springframework.samples.petclinic.model.*");
+		hints.serialization().registerType(Person.class, "org.springframework.samples.petclinic.*");
+		hints.serialization().registerType(Vet.class, "vet");
+		hints.serialization().registerType(Vet.class, "vet.*");
+		hints.serialization().registerType(Vet.class, "org.springframework.samples.petclinic.vet.Vet");
+		hints.serialization().registerType(Vet.class, "org.springframework.samples.petclinic.vet.*");
 		hints.serialization().registerType(Vet.class);
 	}
 
